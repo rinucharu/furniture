@@ -1,0 +1,28 @@
+.footer-section .sofa-img img {
+    max-width: 380px;
+}
+
+.footer-logo-wrap a{
+  text-decoration: none;
+  color: black;
+  font-size: 40px;
+  font-weight: 600;
+}
+
+.links-wrap a{
+  text-decoration: none;
+  color: gray;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.custom-social li a span
+  {
+padding: 10px;
+display: inline;
+
+border-radius: 50%;
+background-color: darkgreen;
+color: white;
+margin: 4px;
+}
